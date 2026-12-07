@@ -1,0 +1,2 @@
+pydataui>=2.24.0
+Pillow>=10.0.0  # optional: signature blank-image detection (degrades gracefully)
